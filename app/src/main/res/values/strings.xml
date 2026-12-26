@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اوپن</string>
+    <string name="status_live">زنده</string>
+    <string name="status_connecting">در حال اتصال</string>
+    <string name="status_halted">بازار متوقف / کم‌تحرک</string>
+    <string name="status_weekend">تعطیلات / آخر هفته</string>
+    <string name="status_offline">قطع اتصال اینترنت</string>
+    <string name="status_discovering">در حال شناسایی نماد GOLD</string>
+    <string name="label_high_24h">بالاترین</string>
+    <string name="label_low_24h">پایین‌ترین</string>
+    <string name="label_volume_24h">حجم معاملات</string>
+    <string name="label_last_update">آخرین به‌روزرسانی</string>
+    <string name="label_retry">تلاش مجدد</string>
+    <string name="label_refresh">به‌روزرسانی</string>
+    <string name="label_back_to_live">آخرین کندل</string>
+    <string name="label_zoom_in">بزرگ‌نمایی نمودار</string>
+    <string name="label_zoom_out">کوچک‌نمایی نمودار</string>
+    <string name="label_auto_scale">خودکار</string>
+    <string name="label_chart_hint">بکشید یا زوم کنید • محور قیمت: تغییر ارتفاع کندل‌ها</string>
+    <string name="login_title_signin">ورود به حساب</string>
+    <string name="login_subtitle_first_run">برای اولین بار، نام کاربری و رمز عبور خود را وارد کنید تا قفل برنامه فعال شود.</string>
+    <string name="login_subtitle_signin">برای مشاهده نمودار زنده طلا، نام کاربری و رمز عبور خود را وارد کنید.</string>
+    <string name="label_username">نام کاربری</string>
+    <string name="label_password">رمز عبور</string>
+    <string name="action_set_and_enter">فعال‌سازی و ورود</string>
+    <string name="action_login">ورود</string>
+    <string name="action_logout">خروج از حساب</string>
+    <string name="action_show_password">نمایش رمز عبور</string>
+    <string name="action_hide_password">مخفی کردن رمز عبور</string>
+    <string name="label_remember_me">مرا به خاطر بسپار (دفعات بعد مستقیم وارد شو)</string>
+</resources>

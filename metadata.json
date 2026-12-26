@@ -1,0 +1,8 @@
+{
+  "name": "Remix اوپن",
+  "description": "نمودار زنده کندلی GOLD در بازار Hyperliquid HIP-3 با تایم‌فریم‌های 1m، 3m و 15m و پس‌زمینه ستاره‌ای متحرک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
